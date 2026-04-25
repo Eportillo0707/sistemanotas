@@ -1,0 +1,52 @@
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Local configuration
+local.properties
+
+# Kotlin
+.kotlin/
+
+# Generated files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# APK / AAB generated files
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google services / Firebase
+google-services.json
+
+# Proguard / R8 generated files
+mapping.txt
+
+# Navigation safe args generated files
+**/generated/
+
+# Misc
+*.tmp
+*.bak
+*.swp
